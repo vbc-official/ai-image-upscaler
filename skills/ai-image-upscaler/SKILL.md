@@ -1,7 +1,7 @@
 ---
 name: ai-image-upscaler
 description: >-
-  Use when applying AI Image Upscaler: Guide super-resolution upscaling, detail enhancement, artifact cleanup, and print DPI prep. / Tối ưu nâng cấp độ phân giải ảnh sắc nét, khử nhiễu và chuẩn hóa chất lượng in ấn.
+  Use when you need to guide super-resolution upscaling, detail enhancement, artifact cleanup, and print DPI prep | Kích hoạt khi cần tối ưu nâng cấp độ phân giải ảnh sắc nét, khử nhiễu và chuẩn hóa chất lượng in ấn.
 ---
 
 # AI Image Upscaler
