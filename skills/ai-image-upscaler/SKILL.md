@@ -1,14 +1,7 @@
 ---
 name: ai-image-upscaler
-description: "Guide super-resolution upscaling, detail enhancement, artifact cleanup, and print DPI prep. / Tối ưu nâng cấp độ phân giải ảnh sắc nét, khử nhiễu và chuẩn hóa chất lượng in ấn."
-metadata:
-  title: "AI Image Upscaler"
-  group: "Global Bilingual"
-  target_users: "Designers, E-commerce Sellers / Thiết kế, Chủ shop"
-  menu_categories:
-    - "Design"
-    - "E-commerce"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Image Upscaler: Guide super-resolution upscaling, detail enhancement, artifact cleanup, and print DPI prep. / Tối ưu nâng cấp độ phân giải ảnh sắc nét, khử nhiễu và chuẩn hóa chất lượng in ấn.
 ---
 
 # AI Image Upscaler
